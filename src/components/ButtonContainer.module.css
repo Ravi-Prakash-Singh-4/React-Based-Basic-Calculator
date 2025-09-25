@@ -1,0 +1,17 @@
+#buttonContainer{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 300px;
+    margin-bottom: 20px;
+}
+
+.calculatorButton{
+    padding: 20px 30px;
+    margin: 5px 5px;
+    border: 2px solid rgb(82, 29, 242);
+    border-radius: 10px;
+    font-family:'Courier New', Courier, monospace;
+    font-size: large;
+    font-weight: 700;
+}
